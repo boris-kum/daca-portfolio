@@ -5,3 +5,15 @@ During Week 2, I audited the UrbanStyle database and identified 5,116 duplicate 
 
 ## Final Presentation Pick (Week 10)
 I chose the **50 impossible future sales dates (`sale_date > '2025-02-28'`)** for the final presentation because future-dated transactions distort monthly and quarterly revenue trends while illustrating why data analysts filter anomalies rather than deleting raw records.
+
+---
+
+## Group Work — UrbanStyle.ltd Cross-Validation & Bridge Carrier
+* **Role:** Task Card D (Cross-Validation & Quality Control) & Department Bridge Carrier
+* **SQL Script:** [`group-work/week2_cross_validation.sql`](./group-work/week2_cross_validation.sql)
+* **Cross-Validation Findings:**
+  * **Orphan customers:** `0` (All sales reference valid customers)
+  * **Orphan products:** `0` (All sales reference valid products)
+  * **Dormant customers:** `592` (Customers with zero purchases)
+  * **Unsold products:** `12` (Catalog items with zero sales)
+* **Department Bridge:** Shared our team's `sales` deduplication metric (`15,234` rows → `10,118` unique invoices; `5,116` duplicate rows removed) in the cohort Department Bridge thread.
