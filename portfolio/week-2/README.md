@@ -17,3 +17,7 @@ I chose the **50 impossible future sales dates (`sale_date > '2025-02-28'`)** fo
   * **Dormant customers:** `592` (Customers with zero purchases)
   * **Unsold products:** `12` (Catalog items with zero sales)
 * **Department Bridge:** Shared our team's `sales` deduplication metric (`15,234` rows → `10,118` unique invoices; `5,116` duplicate rows removed) in the cohort Department Bridge thread.
+
+
+
+* **Team Presentation (Week 2):** [DACA_Week2_SLIDES](https://docs.google.com/presentation/d/1uFrB0dymqR9DfzJX6Y8yorfE4sMQ90ROgJ_7Tgr3CVA/edit?usp=sharing)
