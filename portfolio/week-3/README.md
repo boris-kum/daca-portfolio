@@ -18,4 +18,4 @@ Using `INNER JOIN` to combine `sales` and `customers`, we found that UrbanStyle'
 **Recommendation:** Focus marketing on converting high-value `NULL`-tier buyers into the loyalty program and introduce targeted VIP retention perks for the top ~30% of spenders who drive a disproportionate share of revenue.
 
 * **Individual SQL artefact:** `individual/week3_role_a_sales_customers.sql`
-* **Team shared output:** [Paste link to your team's Google Slide / doc here]
+* **Team shared output:** https://docs.google.com/presentation/d/1sSRWffqWnTC1wo932a9ECXT5MVsCIzG0WYMVsLj1UQ0/edit?slide=id.h600b3dc482f17b3_0_0#slide=id.h600b3dc482f17b3_0_0
